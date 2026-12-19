@@ -1,0 +1,25 @@
+# ===== 서명 키·비밀 정보 (절대 커밋 금지) =====
+*.jks
+*.keystore
+*.p12
+keystore/
+local.properties
+*.idsig
+
+# ===== 빌드 산출물 =====
+out/
+out-*/
+build/
+dist/
+.gradle/
+*.class
+*.dex
+
+# ===== 임시·로그·에디터 파일 =====
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
